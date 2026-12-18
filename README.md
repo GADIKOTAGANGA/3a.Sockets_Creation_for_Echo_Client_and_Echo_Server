@@ -40,7 +40,7 @@ while True:
 ```
 ## OUPUT
 
-<img width="1473" height="1147" alt="Screenshot 2026-11-25 084013" src="https://github.com/user-attachments/assets/7d11b2a6-d644-40f3-9b06-88f5419da355" />
+<img width="1497" height="563" alt="image" src="https://github.com/user-attachments/assets/e23b38b5-9d61-47fb-9dc2-94523e2cd0eb" />
 
 ## RESULT
 Thus, the python program for creating Echo Client and Echo Server using TCP Sockets Links 
